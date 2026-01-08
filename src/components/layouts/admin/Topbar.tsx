@@ -9,7 +9,7 @@ import { User } from "@/features/auth/types";
 import { Links } from "@/lib/links";
 
 import { ThemeManager } from "@/components/layouts/ThemeManager";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import {
     DropdownMenu,
     DropdownMenuContent,

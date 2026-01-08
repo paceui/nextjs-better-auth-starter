@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 
-import { ArrowLeftRightIcon, BookOpenTextIcon, LayoutDashboardIcon, MailsIcon, UsersIcon } from "lucide-react";
+import { LayoutDashboardIcon, MailsIcon, UsersIcon } from "lucide-react";
 
 import { Links } from "@/lib/links";
 
